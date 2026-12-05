@@ -9,7 +9,7 @@ Based in Austin, TX. [LinkedIn](https://www.linkedin.com/in/coleandrews)
 
 | Project | What it does | Stack |
 |---|---|---|
-| [Leadly](https://github.com/candrews809/leadly-saas) | Lead-generation SaaS for local businesses: search a market, save leads, find contact emails, take payment | Node.js, MongoDB, Stripe, Google Places, Resend |
+| [Leadly](https://github.com/candrews809/leadly) | Lead-generation SaaS for local businesses: search a market, save leads, find contact emails, take payment | Node.js, MongoDB, Stripe, Google Places, Resend |
 | [leadly-backend](https://github.com/candrews809/leadly-backend) | The API behind Leadly: accounts, lead pipeline, email finder, Stripe billing and webhooks | Node.js, MongoDB |
 | [leadly-outreach-engine](https://github.com/candrews809/leadly-outreach-engine) | Scheduled cold-email pipeline that runs on GitHub Actions | Python, GitHub Actions |
 | [printify-automation-toolkit](https://github.com/candrews809/printify-automation-toolkit) | Validates and uploads print-on-demand product batches to Printify | Python, Printify API |
